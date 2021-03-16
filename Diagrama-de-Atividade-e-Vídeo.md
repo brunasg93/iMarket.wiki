@@ -3,6 +3,6 @@
 
 ## Vídeo explicativo
 
-![](https://user-images.githubusercontent.com/69943471/111311693-472a1780-863d-11eb-9e9c-314eab0ee5fe.mp4)
+[Vídeo](https://user-images.githubusercontent.com/69943471/111311693-472a1780-863d-11eb-9e9c-314eab0ee5fe.mp4)
 
 
