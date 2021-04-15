@@ -1,1 +1,1 @@
-(![FBI](https://user-images.githubusercontent.com/69943471/114923080-c5c3d180-9e02-11eb-83f3-8a17332fb48c.png))
+![Diagrama de Estado](https://user-images.githubusercontent.com/69943471/114923080-c5c3d180-9e02-11eb-83f3-8a17332fb48c.png)
