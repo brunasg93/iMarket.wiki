@@ -1,15 +1,14 @@
-# iMarket
 
 Atualmente com a pandemia compras de mercado online vem crescendo, e com isso criamos a empresa iMarket, com o objetivo de oferecer os melhores produtos de pequenos comércios regionais e com entrega rápida e eficiente.
 iMarket é um aplicativo que conecta pessoas com pequenos comerciantes de bairro, ajudando-os nesses tempos difíceis a impulsionar seus negócios.
 
 ## O Projeto
 
-[Diagrama de Atividade e Vídeo](https://github.com/brunasg93/iMarket/wiki/Diagrama-de-Atividade-e-V%C3%ADdeo)
+[Diagrama de Atividade e Vídeo](https://github.com/brunasg93/iMarket/wiki/Diagrama-de-Atividade-e-V%C3%ADdeo)<br>
 
+[Diagrama de Domínio](https://github.com/brunasg93/iMarket/wiki/Diagrama-de-Dom%C3%ADnio)<br>
 
-
-[Diagrama de Domínio](https://github.com/brunasg93/iMarket/wiki/Diagrama-de-Dom%C3%ADnio)
+[Diagrama de Estado](https://github.com/brunasg93/iMarket/wiki/Diagrama-de-Estado)
 
 
 
