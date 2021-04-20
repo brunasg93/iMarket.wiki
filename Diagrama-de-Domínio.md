@@ -1,1 +1,1 @@
-![diagrmaDominio](https://user-images.githubusercontent.com/64371781/112737957-73973b00-8f3d-11eb-8e9d-46f5ef8b503f.jpg)
+![Untitled Diagram (4)](https://user-images.githubusercontent.com/64544225/115466617-b4b20080-a206-11eb-8103-2a824978d2ef.png)
