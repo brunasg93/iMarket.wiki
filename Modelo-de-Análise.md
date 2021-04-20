@@ -6,3 +6,5 @@ LINK FIGMA : https://www.figma.com/file/5kYHYbnYp8Zzu0t9At42pH/IMarket?node-id=0
 ![WhatsApp Image 2021-04-16 at 09 31 22](https://user-images.githubusercontent.com/69943471/115149257-a498f600-a039-11eb-9113-ffaccdf14bba.jpeg)
 ![WhatsApp Image 2021-04-16 at 09 31 22 (1)](https://user-images.githubusercontent.com/69943471/115149261-a6fb5000-a039-11eb-9a13-6f9415bf2fca.jpeg)
 ![WhatsApp Image 2021-04-16 at 09 31 22 (2)](https://user-images.githubusercontent.com/69943471/115149265-a95daa00-a039-11eb-9423-8b9c7c5eb1b1.jpeg)
+![IMarket (3)_page-0008](https://user-images.githubusercontent.com/64544225/115472004-50e00580-a20f-11eb-8afa-8a93d4cde909.jpg)
+![image](https://user-images.githubusercontent.com/64544225/115472086-7a009600-a20f-11eb-8cfd-3b66708d82b5.png)
