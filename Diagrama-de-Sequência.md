@@ -10,3 +10,4 @@
 ![ReceberPedido](https://user-images.githubusercontent.com/64371781/120004061-b5c81180-bfac-11eb-8f1b-017ae69ada41.png)
 ![SelecionarProduto](https://user-images.githubusercontent.com/64371781/120004062-b5c81180-bfac-11eb-9df5-c3ebf09a8ed3.png)
 ![VisualizarCarrinho](https://user-images.githubusercontent.com/64371781/120004064-b660a800-bfac-11eb-8812-79ad64c09d95.png)
+![ReceberPagamento](https://user-images.githubusercontent.com/64371781/120105040-bdfb8a80-c12d-11eb-81b8-0ca1e728a9ad.png)
