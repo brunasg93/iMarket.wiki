@@ -17,9 +17,9 @@ iMarket é um aplicativo que conecta pessoas com pequenos comerciantes de bairro
 
 [Casos de Classe](https://github.com/brunasg93/iMarket/wiki/Diagrama-de-Classe)<br>
 
-[Diagrama de Sequência](https://github.com/brunasg93/iMarket/wiki/Diagrama-de-Sequ%C3%AAncia)
+[Diagrama de Sequência](https://github.com/brunasg93/iMarket/wiki/Diagrama-de-Sequ%C3%AAncia) <br>
 
-
+[Diagrama de Componente](https://github.com/brunasg93/iMarket/wiki/Diagrama-de-Componentes)
 
 
 
